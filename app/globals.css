@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: vazirMATN;
+    src: url('../public//fonts/fonts/ttf/Vazirmatn-Regular.ttf');
+}
+
+.TD{
+    transition: all 500ms;
+}
+*{
+    font-family: vazirMATN;
+}
+.FCC{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.openModalShop{
+    animation: openModalShopAnimate .3s ease-in;
+}
+.closeModalShop {
+    animation: closeModalShopAnimate .3s ease-out;
+}
+@keyframes openModalShopAnimate {
+    0%{
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    90%{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@keyframes closeModalShopAnimate {
+    0%{
+        opacity: 1;
+        transform: translateY(0);
+    }
+    90%{
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+}
